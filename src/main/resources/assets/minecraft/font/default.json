@@ -1,0 +1,184 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/axe.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue701"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/mace.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue702"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/nethop.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue703"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/pot.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue704"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/smp.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue705"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/sword.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue706"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/uhc.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue707"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:tierlist/crystal.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue708"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/bed.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue801"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/bow.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue802"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/creeper.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue803"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/debuff.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue804"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/dia_crystal.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue805"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/dia_smp.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue806"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/elytra.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue807"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/manhunt.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue808"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/minecart.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue809"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/og_vanilla.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue810"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/speed.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue811"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "arisetierlist:subtiers/trident.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "\ue812"
+      ]
+    }
+  ]
+}
