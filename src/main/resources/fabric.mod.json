@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "arisetierlist",
+  "version": "${version}",
+  "name": "Arise Tier List",
+  "description": "Arise Tier List and Subtiers display with IGN-based Supabase lookup.",
+  "authors": [
+    "Arise"
+  ],
+  "license": "MPL-2.0",
+  "icon": "assets/arisetierlist/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.arise.arisetierlist.AriseTierList"
+    ],
+    "ukulib": [
+      "com.arise.arisetierlist.config.UkulibIntegration"
+    ]
+  },
+  "mixins": [
+    "AriseTierList.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": "1.21.3",
+    "ukulib": "^1.6.0"
+  }
+}
