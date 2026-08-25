@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.arise.arisetierlist.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinPlayerEntity"
+  ],
+  "client": [
+    "MixinPlayerListHud",
+    "MixinTextDisplayEntityRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
